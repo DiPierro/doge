@@ -1,8 +1,8 @@
-Sun Dec 13 15:14:04 UTC 2026: Starting leases scraper
-Sun Dec 13 15:14:04 UTC 2026: Fetching first page to determine total pages for leases endpoint...
-Sun Dec 13 15:14:04 UTC 2026: Found 1 total pages with 264 expected results
-Sun Dec 13 15:14:04 UTC 2026: Fetching data for page 1...
-Sun Dec 13 15:14:04 UTC 2026: Page 1: Downloaded 264 items
-Sun Dec 13 15:14:04 UTC 2026: Creating consolidated JSON file: leases.json
-Sun Dec 13 15:14:04 UTC 2026: Download completed. Downloaded 264 items (expected: 264)
-Sun Dec 13 15:14:04 UTC 2026: Script completed. Results saved to leases.json, logs saved to leases_scraper.log
+Sun Dec 20 07:22:33 UTC 2026: Starting leases scraper
+Sun Dec 20 07:22:33 UTC 2026: Fetching first page to determine total pages for leases endpoint...
+Sun Dec 20 07:22:33 UTC 2026: Found 1 total pages with 264 expected results
+Sun Dec 20 07:22:33 UTC 2026: Fetching data for page 1...
+Sun Dec 20 07:22:34 UTC 2026: Page 1: Downloaded 264 items
+Sun Dec 20 07:22:34 UTC 2026: Creating consolidated JSON file: leases.json
+Sun Dec 20 07:22:34 UTC 2026: Download completed. Downloaded 264 items (expected: 264)
+Sun Dec 20 07:22:34 UTC 2026: Script completed. Results saved to leases.json, logs saved to leases_scraper.log
